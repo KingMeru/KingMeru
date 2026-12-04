@@ -43,7 +43,7 @@
 ## 🎓 Education
 
 **Bachelor of Computer Science Co-op (Honours)**  
-Software Engineering | Business (Entrepreneurship)  
+Software Engineering  
 📍 Carleton University  
 📌 CGPA: 10.56 / 12  
 🏆 Dean's Honour's List 2022-2023,  Dean's Honour's List 2025, Clarence C. Gibson Scholarship, President's Scholarship, \
