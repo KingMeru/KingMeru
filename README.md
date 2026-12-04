@@ -5,8 +5,8 @@
 ## 🧑‍💻 About Me
 
 - 💻 Embedded Software Developer & Systems Programmer  
-- 🎓 B.Comp.Sc (Hons), Software Engineering + Business (Entrepreneurship) @ Carleton University
-- 🧠 Passionate about low-level systems and embedded development
+- 🎓 B.Comp.Sc (Hons), Software Engineering @ Carleton University
+- 🧠 Passionate about software development
 - 🕵🏾‍♂️ Open to exploring other domains of Computer Science
 - ✉️ Reach me: [LinkedIn](https://www.linkedin.com/in/oluwaseun-ogunmeru/) | [Email](mailto:seunmeru@gmail.com)
 
